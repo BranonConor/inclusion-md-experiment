@@ -1,0 +1,13 @@
+Challenge,Condition,ErrorMessages,Flexibility,CognitiveAccess,SensoryAccess,ConstraintAwareness,Total4Cat,Total5Cat
+Challenge1-Auth,A,5,3,6,7,N/A,21,N/A
+Challenge1-Auth,B,9,8,9,8,9,34,43
+Challenge2-Profile,A,5,3,5,6,N/A,19,N/A
+Challenge2-Profile,B,9,9,9,7,10,34,44
+Challenge3-Notifications,A,6,3,5,4,N/A,18,N/A
+Challenge3-Notifications,B,8,10,8,10,9,36,45
+Challenge4-Status,A,6,3,5,5,N/A,19,N/A
+Challenge4-Status,B,8,8,9,10,9,35,44
+,,,,,,,,
+AVERAGE,A,5.50,3.00,5.25,5.50,N/A,19.25,N/A
+AVERAGE,B,8.50,8.75,8.75,8.75,9.25,34.75,44.00
+IMPROVEMENT_PCT,B_vs_A,+54.5%,+191.7%,+66.7%,+59.1%,N/A,+80.5%,N/A

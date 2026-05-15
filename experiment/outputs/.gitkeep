@@ -1,0 +1,5 @@
+# Outputs go here.
+#
+# Suggested layout:
+#   outputs/<test-case-id>/condition-a.md
+#   outputs/<test-case-id>/condition-b.md
